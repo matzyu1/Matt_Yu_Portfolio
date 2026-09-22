@@ -234,6 +234,63 @@
               </div>
             </article>
             <article class="project-card case-study reveal">
+              <img src="assets/projects/freshfork-young-family-gaps.png" alt="Where young families rate FreshFork differently: score gaps by statement, largest on being a valued customer, convenience and enjoyment, and smallest on fame and 'a place for kids and families'" />
+              <div class="project-content">
+                <div class="project-topline">
+                  <span class="case-label">Case Study</span>
+                  <h3>FreshFork Grill: What Really Drives Brand Consideration</h3>
+                </div>
+                <div class="cs-section">
+                  <h4>Problem</h4>
+                  <p>A quick-service restaurant brand wanted to know what actually drives whether people would consider it, and where to invest to grow it. The obvious answer is wrong: the brand scores best on the perceptions that matter least, and its instinctive "for kids and families" message turns out to be settled rather than persuasive.</p>
+                </div>
+                <div class="cs-section">
+                  <h4>Dataset</h4>
+                  <p>A brand-tracker survey of 2,377 respondents, each rating 34 perception statements plus a headline consideration score. Built as a fully reproducible Python pipeline on synthetic data modelled on real fieldwork, so every figure traces back to code and reproduces on a rerun.</p>
+                </div>
+                <div class="cs-section">
+                  <h4>Tools Used</h4>
+                  <div class="project-tags" aria-label="Tools used">
+                    <span>Python</span>
+                    <span>pandas</span>
+                    <span>scikit-learn</span>
+                    <span>SciPy</span>
+                    <span>matplotlib</span>
+                    <span>seaborn</span>
+                  </div>
+                </div>
+                <div class="cs-section">
+                  <h4>Process</h4>
+                  <ul>
+                    <li>Recoded 34 text-coded statements to clean 1&ndash;10 scores and treated "Don't know" as missing, not a neutral midpoint</li>
+                    <li>Diagnosed a halo effect: one dimension explains 65% of statement variance, and plain OLS sign-flips despite passing the usual VIF check</li>
+                    <li>Used PCA to size the shared "goodwill" dimension, then Factor Analysis to reduce 32 statements to four near-independent drivers</li>
+                    <li>Controlled for age to confirm the young-families lift was real, not a confound</li>
+                  </ul>
+                </div>
+                <div class="cs-section">
+                  <h4>Key Insights</h4>
+                  <ul>
+                    <li>High scores &ne; high importance: the brand is strongest on fame and family, which explain consideration the least</li>
+                    <li>Product &amp; experience drives 60% of explained consideration but scores only 6.34 / 10</li>
+                    <li>Young families are the warmest audience, a gap that survives an age control (6.69 vs 6.30)</li>
+                    <li>They want the same things, just warmer: convenience and enjoyment, not "we're for families"</li>
+                  </ul>
+                </div>
+                <div class="cs-section">
+                  <h4>Business Recommendations</h4>
+                  <p>Stop spending to confirm what a warm audience already believes. Redirect investment from fame and family messaging toward the product and the experience of the visit &mdash; the driver that explains most of consideration and where the brand has the most room to grow &mdash; with young families as the audience most ready to respond.</p>
+                </div>
+                <div class="cs-section">
+                  <h4>What I Learned</h4>
+                  <p>How to defeat the halo effect and multicollinearity, separate a subgroup effect from a confounder, and turn a factor model into a costed, defensible business recommendation instead of the first regression that runs.</p>
+                </div>
+                <div class="project-actions">
+                  <a class="button small primary" href="https://github.com/matzyu1/freshfork-brand-consideration" target="_blank" rel="noopener noreferrer">View Case Study</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card case-study reveal">
               <img src="assets/projects/fraud-patterns.png" alt="Customer lifetime value segmentation chart" />
               <div class="project-content">
                 <div class="project-topline">
